@@ -102,6 +102,8 @@ Users sign a challenge with their private key for authentication.
 
 The smart contract verifies signatures to confirm identity.
 
+# OUTPUT: 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/3ad90b99-602b-428a-8b13-20c0f5aed44b" />
 
 
 # High-Level Overview:
@@ -114,3 +116,4 @@ Uses Ethereum's built-in cryptographic functions.
 Inspired by Web3 login solutions like MetaMask authentication.
 
 # RESULT: 
+Thus, the output is verified and deployed successfully.
